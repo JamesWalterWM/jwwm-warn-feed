@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-04T07:18:47.607308+00:00",
+  "generated": "2026-12-08T00:25:10.548001+00:00",
   "source": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "filings": [
+    {
+      "company": "Expand Completions Services, LLC",
+      "county": "Washington",
+      "affected": "95",
+      "effective": "12/1/2026",
+      "type": "Closure"
+    },
     {
       "company": "ITG Cigars, Inc",
       "county": "Schuylkill",
@@ -50,13 +57,6 @@
       "affected": "67",
       "effective": "12/14/2026",
       "type": "Closure"
-    },
-    {
-      "company": "Republic Amusements",
-      "county": "Cumberland",
-      "affected": "48",
-      "effective": "12/20/2026",
-      "type": "Layoff"
     }
   ]
 }
