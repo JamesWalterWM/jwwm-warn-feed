@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-08T00:25:10.548001+00:00",
+  "generated": "2026-12-11T04:17:24.612915+00:00",
   "source": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
   "filings": [
+    {
+      "company": "Mountain Laurel Recovery Center",
+      "county": "Tioga",
+      "affected": "98",
+      "effective": "beginning 12/31/2026; ending 2/6/2027",
+      "type": "Closure"
+    },
     {
       "company": "Expand Completions Services, LLC",
       "county": "Washington",
@@ -15,6 +22,13 @@
       "affected": "53",
       "effective": "2/1/2027",
       "type": "Closure"
+    },
+    {
+      "company": "Almo Corporation",
+      "county": "Philadelphia",
+      "affected": "73",
+      "effective": "2/5/2027 - 3/31/2027",
+      "type": "Layoff"
     },
     {
       "company": "J. L. Clark LLC",
@@ -43,20 +57,6 @@
       "affected": "81",
       "effective": "beginning 3/1/2027; ending 6/15/2027",
       "type": "Layoff"
-    },
-    {
-      "company": "Starbucks",
-      "county": "Philadelphia",
-      "affected": "18",
-      "effective": "12/6/2026",
-      "type": "Closure"
-    },
-    {
-      "company": "Powered by FTGU, LLC",
-      "county": "Lancaster",
-      "affected": "67",
-      "effective": "12/14/2026",
-      "type": "Closure"
     }
   ]
 }
